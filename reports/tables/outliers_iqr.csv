@@ -1,0 +1,6 @@
+variable,q1,q3,limite_inf,limite_sup,n_outliers_IQR,pct_outliers
+Air temperature [K],298.3,301.5,293.5,306.29999999999995,0,0.0
+Process temperature [K],308.8,311.1,305.35,314.55000000000007,0,0.0
+Rotational speed [rpm],1423.0,1612.0,1139.5,1895.5,418,4.18
+Torque [Nm],33.2,46.8,12.800000000000011,67.19999999999999,69,0.69
+Tool wear [min],53.0,162.0,-110.5,325.5,0,0.0

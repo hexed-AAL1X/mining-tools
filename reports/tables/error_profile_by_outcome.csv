@@ -1,0 +1,5 @@
+tipo_error,n,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+FN,8,300.64,310.32,1488.88,42.28,207.5
+FP,1,300.6,311.7,1428.0,52.6,208.0
+VN,1448,300.0,310.01,1539.51,39.51,108.32
+VP,43,300.71,310.09,1496.42,51.81,143.42

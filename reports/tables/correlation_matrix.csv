@@ -1,0 +1,7 @@
+,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Machine failure
+Air temperature [K],1.0,0.876,0.023,-0.014,0.014,0.083
+Process temperature [K],0.876,1.0,0.019,-0.014,0.013,0.036
+Rotational speed [rpm],0.023,0.019,1.0,-0.875,0.0,-0.044
+Torque [Nm],-0.014,-0.014,-0.875,1.0,-0.003,0.191
+Tool wear [min],0.014,0.013,0.0,-0.003,1.0,0.105
+Machine failure,0.083,0.036,-0.044,0.191,0.105,1.0

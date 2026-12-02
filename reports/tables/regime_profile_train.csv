@@ -1,0 +1,4 @@
+regimen,n,tasa_falla,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+0,2798,0.02,298.26,308.74,1474.04,43.35,104.31
+1,2720,0.06,301.72,311.25,1466.78,43.77,110.4
+2,1482,0.02,300.15,310.13,1794.34,26.69,109.99

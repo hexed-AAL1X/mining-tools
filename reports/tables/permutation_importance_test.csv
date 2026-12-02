@@ -1,0 +1,7 @@
+variable,caida_pr_auc_media,desv_std
+Torque [Nm],0.7212,0.0416
+Air temperature [K],0.5759,0.0348
+Rotational speed [rpm],0.5699,0.0362
+Process temperature [K],0.403,0.04
+Tool wear [min],0.2877,0.0455
+Type,0.0271,0.0079

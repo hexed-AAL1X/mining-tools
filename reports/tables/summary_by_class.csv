@@ -1,0 +1,11 @@
+,,0,1
+Air temperature [K],mean,299.97,300.89
+Air temperature [K],median,300.0,301.6
+Process temperature [K],mean,310.0,310.29
+Process temperature [K],median,310.0,310.4
+Rotational speed [rpm],mean,1540.26,1496.49
+Rotational speed [rpm],median,1507.0,1365.0
+Torque [Nm],mean,39.63,50.17
+Torque [Nm],median,39.9,53.7
+Tool wear [min],mean,106.69,143.78
+Tool wear [min],median,107.0,165.0

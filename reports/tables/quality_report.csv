@@ -1,0 +1,12 @@
+indicador,valor
+filas,10000
+columnas,14
+valores nulos (total),0
+filas duplicadas,0
+UDI duplicado,0
+Product ID duplicado,0
+categorías de Type,"H, L, M"
+tasa de falla (%),3.39
+falla=1 sin ningún subtipo marcado,9
+falla=0 con algún subtipo marcado,18
+filas con subtipos múltiples,24

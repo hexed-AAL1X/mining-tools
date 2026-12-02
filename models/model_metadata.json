@@ -1,0 +1,45 @@
+{
+  "modelo_seleccionado": "hist_gradient_boosting",
+  "hiperparametros": {
+    "learning_rate": 0.046393393464319074,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 11,
+    "l2_regularization": 9.086456511753768,
+    "max_iter": 400
+  },
+  "umbral_decision": 0.9349950845388246,
+  "criterio_umbral": "maximiza F1 en validación",
+  "cv_pr_auc_train": 0.8921183618557352,
+  "metricas_validacion": {
+    "pr_auc": 0.82388780551956,
+    "roc_auc": 0.9443429545731337,
+    "threshold": 0.9349950845388246,
+    "accuracy": 0.99,
+    "precision": 0.9736842105263158,
+    "recall": 0.7254901960784313,
+    "f1": 0.8314606741573034,
+    "tp": 37,
+    "fp": 1,
+    "fn": 14,
+    "tn": 1448
+  },
+  "features_entrada": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type"
+  ],
+  "tamano_split": {
+    "train": 7000,
+    "val": 1500,
+    "test": 1500
+  },
+  "random_state": 42,
+  "versiones": {
+    "python_sklearn": "1.9.1"
+  },
+  "entrenado_en": "2026-12-01T22:41:31",
+  "nota": "El modelo se ajusta solo con train; el test se usa en evaluate.py."
+}

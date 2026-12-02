@@ -1,0 +1,58 @@
+Modelo: hist_gradient_boosting | umbral=0.9350
+
+Métricas en TEST:
+                        pr_auc  roc_auc  threshold  accuracy  precision  recall      f1    tp   fp    fn      tn
+modelo_final (test)    0.9363   0.9882      0.935     0.994     0.9773  0.8431  0.9053  43.0  1.0   8.0  1448.0
+baseline_prior (test)  0.0340   0.5000      0.500     0.966     0.0000  0.0000  0.0000   0.0  0.0  51.0  1449.0 
+
+IC 95 % (bootstrap, test):
+ metrica  valor_puntual  ic95_inf  ic95_sup
+ pr_auc         0.9363    0.8772    0.9873
+ recall         0.8431    0.7447    0.9362 
+
+Importancia por permutación (caída de PR-AUC):
+                variable  caida_pr_auc_media  desv_std
+            Torque [Nm]              0.7212    0.0416
+    Air temperature [K]              0.5759    0.0348
+ Rotational speed [rpm]              0.5699    0.0362
+Process temperature [K]              0.4030    0.0400
+        Tool wear [min]              0.2877    0.0455
+                   Type              0.0271    0.0079 
+
+K-Means elegido: k=3
+Perfil por régimen (train):
+             n  tasa_falla  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]
+regimen                                                                                                                      
+0        2798        0.02               298.26                   308.74                 1474.04        43.35           104.31
+1        2720        0.06               301.72                   311.25                 1466.78        43.77           110.40
+2        1482        0.02               300.15                   310.13                 1794.34        26.69           109.99 
+
+Subtipos de falla de los FN (post-hoc):
+subtipos_reales (post-hoc)
+TWF        4
+OSF        3
+ninguno    1 
+
+Perfil medio por resultado (test):
+                n  Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]
+tipo_error                                                                                                          
+FN             8               300.64                   310.32                 1488.88        42.28           207.50
+FP             1               300.60                   311.70                 1428.00        52.60           208.00
+VN          1448               300.00                   310.01                 1539.51        39.51           108.32
+VP            43               300.71                   310.09                 1496.42        51.81           143.42 
+
+Errores por tipo de producto (test):
+           n  fallas_reales  recall   FP   FN
+Type                                        
+H     158.0            2.0  0.5000  0.0  1.0
+L     875.0           31.0  0.8387  1.0  5.0
+M     467.0           18.0  0.8889  0.0  2.0 
+
+Errores por régimen (test):
+              n  fallas_reales  tasa_falla   FP   FN  error_total_pct
+regimen                                                             
+0        600.0           16.0      0.0267  0.0  2.0             0.33
+1        600.0           27.0      0.0450  1.0  3.0             0.67
+2        300.0            8.0      0.0267  0.0  3.0             1.00 
+
+Falsos negativos en test: 8
